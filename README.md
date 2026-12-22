@@ -1,51 +1,42 @@
-## 👋 Hi, I'm Kevin Kyalo!
+## Hi, I'm Kevin 👋
 
-🚀 A growth-minded full-stack software engineer based in Nairobi, Kenya — passionate about building secure, scalable fintech systems.  
+**Backend engineer in Nairobi, Kenya.** Payments. Wallets. Investments. Multi-tenant SaaS. I build the backend behind them: reliable, secure systems in Node.js, TypeScript and PostgreSQL.
 
-💻 3+ years of experience in backend development using **Java (Spring Boot)** and **Javascript (Node.js)**, working with **microservices**, **Kafka**, and **event-driven architectures**.  
-🌐 On the frontend, I enjoy building intuitive interfaces with **React** and **Next.js**.  
-🔭 Currently solving complex challenges at **Co-operative Bank of Kenya**.
-
----
-
-## 💼 Tech I Enjoy
-
-**Languages & Frameworks**  
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) 
-
-**Tools & Platforms**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) 
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white) 
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) 
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+- 🔭 Building multi-tenant SaaS at **Pepper HQ** (London, remote): Stripe, Square and Orkestro integrations, subscription perks, and an opening-hours service for 350+ merchants.
+- 🏦 Before that: a QR payments engine to Central Bank of Kenya standards and bulk "Send to Many" transfers at **Co-operative Bank**; a prepaid electricity API for millions of Lagos customers at **Indra**; automated withdrawals on Safaricom's **Ziidi** wealth platform at **Huawei**, as assets grew from KES 3M to KES 100M, kept at a 99.99% SLA.
+- 🌱 Building in public: a **multi-tenant HR & global payroll API** — NestJS, PostgreSQL row-level security, idempotent payouts, per-country tax rules.
+- 🎓 BSc Computer Science, First Class Honours — University of Nairobi.
 
 ---
 
-## 🤝 Let's Connect
+### 🛠️ Tech I work with
 
-<a href="https://www.linkedin.com/in/kevin-kyalo">
-  <img src="https://cdn.worldvectorlogo.com/logos/linkedin-icon-2.svg" alt="LinkedIn" width="30"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://x.com/kyalo_vibes">
-  <img src="https://cdn.worldvectorlogo.com/logos/twitter-6.svg" alt="X (Twitter)" width="30"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:kevin.kioko4@gmail.com">
-  <img src="https://cdn.worldvectorlogo.com/logos/gmail-icon-2.svg" alt="Gmail" width="30"/>
-</a>
+**Languages**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+**Backend**
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+
+**Data**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Cloud & delivery**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+### 🤝 Let's connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-D42228?style=flat-square&logo=googlechrome&logoColor=white)](https://YOUR-DOMAIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-kyalo/)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kyalo_vibes)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kevin.kioko4@gmail.com)
